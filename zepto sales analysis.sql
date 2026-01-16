@@ -316,8 +316,8 @@ INSERT INTO sales_data VALUES (300, 'Kabir', 'Sports', 'East', 1057.99, 10, 841.
 
 -- SQL QUESTIONS 
 
--- 1. Compute a 7-day moving average of sales for each region using:
---    ROWS BETWEEN 6 PRECEDING AND CURRENT ROW.
+-- 1. Compute a 7-day moving average of sales for each region 
+
 SELECT
     region,
     sale_date,
@@ -331,8 +331,7 @@ FROM sales_data
 ORDER BY region, sale_date;
 
 
--- 2. For each department, calculate a running total of profit ordered by sale_date using:
---    RANGE BETWEEN UNBOUNDED PRECEDING AND CURRENT ROW.
+-- 2. For each department, calculate a running total of profit ordered by sale_date 
 SELECT
     department,
     sale_date,
@@ -346,8 +345,8 @@ ORDER BY department, sale_date;
 
 
 
--- 3. Find the difference between today's sales and the average of the previous 3 days using:
---    ROWS BETWEEN 3 PRECEDING AND 1 PRECEDING.
+-- 3. Find the difference between today's sales and the average of the previous 3 days
+
 SELECT
     sale_date,
     sales,
@@ -362,8 +361,8 @@ ORDER BY region, sale_date;
 
 
 
--- 4. For each region, compute the maximum sales value in the last 10 rows using:
---    ROWS BETWEEN 9 PRECEDING AND CURRENT ROW.
+-- 4. For each region, compute the maximum sales value in the last 10 rows 
+
 SELECT
     region,
     sale_date,
@@ -380,8 +379,7 @@ ORDER BY region, sale_date;
 
 
 
--- 5. Identify transactions where sales are greater than the average of the next 5 rows using:
---    ROWS BETWEEN 1 FOLLOWING AND 5 FOLLOWING.
+-- 5. Identify transactions where sales are greater than the average of the next 5 rows 
 WITH t AS (
     SELECT
         sale_id,
